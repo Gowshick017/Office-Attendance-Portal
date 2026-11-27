@@ -1,0 +1,52 @@
+
+# Node.js dependencies and generated builds
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Build and editor caches
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Private backups
+private_backups/
+
+# Employee data and SQLite databases
+backend/database/*.db
+backend/database/*.db-*
+backend/database/*session*.json
+frontend/data/*.db
+frontend/data/*.db.*
+frontend/data/*.json
+
+# Local attendance configuration
+backend/scripts/config.json
+
+# Biometric models and local model caches
+backend/models/
+*.onnx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak

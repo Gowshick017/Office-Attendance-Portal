@@ -1,0 +1,36 @@
+{
+  "name": "attendflow-ai-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/patch-next.js",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "postinstall": "node scripts/patch-next.js",
+    "clean": "node -e \"try { fs.rmSync('.next', { recursive: true, force: true }); console.log('.next cache cleaned'); } catch(e) {}\"",
+    "db:init": "python ../backend/database/init_db.py",
+    "db:status": "python ../backend/database/inspect_db.py"
+  },
+  "dependencies": {
+    "@swc/helpers": "^0.5.24",
+    "caniuse-lite": "^1.0.30001820",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.453.0",
+    "mysql2": "^3.24.6",
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5"
+  }
+}
